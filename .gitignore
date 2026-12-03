@@ -1,0 +1,6 @@
+﻿public/proofs/
+*.png
+*.jpg
+*.jpeg
+.env
+
