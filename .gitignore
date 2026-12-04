@@ -2,5 +2,8 @@
 *.png
 *.jpg
 *.jpeg
+!public/previews/
+!public/previews/**/
+!public/previews/**/*.jpg
 .env
 
